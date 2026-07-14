@@ -15,4 +15,5 @@ LEFT JOIN hr.locations l
 LEFT JOIN hr.countries c
     ON l.country_id = c.country_id
 LEFT JOIN hr.regions r
-    ON c.region_id = r.region_id;
+    ON c.region_id = r.region_id
+WHERE r.region_name IS NOT NULL;
