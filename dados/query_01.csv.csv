@@ -1,0 +1,107 @@
+"EMPLOYEE_ID","DEPARTMENT_ID","DEPARTMENT_NAME","JOB_ID","JOB_TITLE","SALARY"
+200,10,"Administration","AD_ASST","Administration Assistant",4400
+201,20,"Marketing","MK_MAN","Marketing Manager",13000
+202,20,"Marketing","MK_REP","Marketing Representative",6000
+114,30,"Purchasing","PU_MAN","Purchasing Manager",11000
+115,30,"Purchasing","PU_CLERK","Purchasing Clerk",3100
+116,30,"Purchasing","PU_CLERK","Purchasing Clerk",2900
+117,30,"Purchasing","PU_CLERK","Purchasing Clerk",2800
+118,30,"Purchasing","PU_CLERK","Purchasing Clerk",2600
+119,30,"Purchasing","PU_CLERK","Purchasing Clerk",2500
+203,40,"Human Resources","HR_REP","Human Resources Representative",6500
+120,50,"Shipping","ST_MAN","Stock Manager",8000
+121,50,"Shipping","ST_MAN","Stock Manager",8200
+122,50,"Shipping","ST_MAN","Stock Manager",7900
+123,50,"Shipping","ST_MAN","Stock Manager",6500
+124,50,"Shipping","ST_MAN","Stock Manager",5800
+125,50,"Shipping","ST_CLERK","Stock Clerk",3200
+126,50,"Shipping","ST_CLERK","Stock Clerk",2700
+127,50,"Shipping","ST_CLERK","Stock Clerk",2400
+128,50,"Shipping","ST_CLERK","Stock Clerk",2200
+129,50,"Shipping","ST_CLERK","Stock Clerk",3300
+130,50,"Shipping","ST_CLERK","Stock Clerk",2800
+131,50,"Shipping","ST_CLERK","Stock Clerk",2500
+132,50,"Shipping","ST_CLERK","Stock Clerk",2100
+133,50,"Shipping","ST_CLERK","Stock Clerk",3300
+134,50,"Shipping","ST_CLERK","Stock Clerk",2900
+135,50,"Shipping","ST_CLERK","Stock Clerk",2400
+136,50,"Shipping","ST_CLERK","Stock Clerk",2200
+137,50,"Shipping","ST_CLERK","Stock Clerk",3600
+138,50,"Shipping","ST_CLERK","Stock Clerk",3200
+139,50,"Shipping","ST_CLERK","Stock Clerk",2700
+140,50,"Shipping","ST_CLERK","Stock Clerk",2500
+141,50,"Shipping","ST_CLERK","Stock Clerk",3500
+142,50,"Shipping","ST_CLERK","Stock Clerk",3100
+143,50,"Shipping","ST_CLERK","Stock Clerk",2600
+144,50,"Shipping","ST_CLERK","Stock Clerk",2500
+180,50,"Shipping","SH_CLERK","Shipping Clerk",3200
+181,50,"Shipping","SH_CLERK","Shipping Clerk",3100
+182,50,"Shipping","SH_CLERK","Shipping Clerk",2500
+183,50,"Shipping","SH_CLERK","Shipping Clerk",2800
+184,50,"Shipping","SH_CLERK","Shipping Clerk",4200
+185,50,"Shipping","SH_CLERK","Shipping Clerk",4100
+186,50,"Shipping","SH_CLERK","Shipping Clerk",3400
+187,50,"Shipping","SH_CLERK","Shipping Clerk",3000
+188,50,"Shipping","SH_CLERK","Shipping Clerk",3800
+189,50,"Shipping","SH_CLERK","Shipping Clerk",3600
+190,50,"Shipping","SH_CLERK","Shipping Clerk",2900
+191,50,"Shipping","SH_CLERK","Shipping Clerk",2500
+192,50,"Shipping","SH_CLERK","Shipping Clerk",4000
+193,50,"Shipping","SH_CLERK","Shipping Clerk",3900
+194,50,"Shipping","SH_CLERK","Shipping Clerk",3200
+195,50,"Shipping","SH_CLERK","Shipping Clerk",2800
+196,50,"Shipping","SH_CLERK","Shipping Clerk",3100
+197,50,"Shipping","SH_CLERK","Shipping Clerk",3000
+198,50,"Shipping","SH_CLERK","Shipping Clerk",2600
+199,50,"Shipping","SH_CLERK","Shipping Clerk",2600
+103,60,"IT","IT_PROG","Programmer",9000
+104,60,"IT","IT_PROG","Programmer",6000
+105,60,"IT","IT_PROG","Programmer",4800
+106,60,"IT","IT_PROG","Programmer",4800
+107,60,"IT","IT_PROG","Programmer",4200
+204,70,"Public Relations","PR_REP","Public Relations Representative",10000
+145,80,"Sales","SA_MAN","Sales Manager",14000
+146,80,"Sales","SA_MAN","Sales Manager",13500
+147,80,"Sales","SA_MAN","Sales Manager",12000
+148,80,"Sales","SA_MAN","Sales Manager",11000
+149,80,"Sales","SA_MAN","Sales Manager",10500
+150,80,"Sales","SA_REP","Sales Representative",10000
+151,80,"Sales","SA_REP","Sales Representative",9500
+152,80,"Sales","SA_REP","Sales Representative",9000
+153,80,"Sales","SA_REP","Sales Representative",8000
+154,80,"Sales","SA_REP","Sales Representative",7500
+155,80,"Sales","SA_REP","Sales Representative",7000
+156,80,"Sales","SA_REP","Sales Representative",10000
+157,80,"Sales","SA_REP","Sales Representative",9500
+158,80,"Sales","SA_REP","Sales Representative",9000
+159,80,"Sales","SA_REP","Sales Representative",8000
+160,80,"Sales","SA_REP","Sales Representative",7500
+161,80,"Sales","SA_REP","Sales Representative",7000
+162,80,"Sales","SA_REP","Sales Representative",10500
+163,80,"Sales","SA_REP","Sales Representative",9500
+164,80,"Sales","SA_REP","Sales Representative",7200
+165,80,"Sales","SA_REP","Sales Representative",6800
+166,80,"Sales","SA_REP","Sales Representative",6400
+167,80,"Sales","SA_REP","Sales Representative",6200
+168,80,"Sales","SA_REP","Sales Representative",11500
+169,80,"Sales","SA_REP","Sales Representative",10000
+170,80,"Sales","SA_REP","Sales Representative",9600
+171,80,"Sales","SA_REP","Sales Representative",7400
+172,80,"Sales","SA_REP","Sales Representative",7300
+173,80,"Sales","SA_REP","Sales Representative",6100
+174,80,"Sales","SA_REP","Sales Representative",11000
+175,80,"Sales","SA_REP","Sales Representative",8800
+176,80,"Sales","SA_REP","Sales Representative",8600
+177,80,"Sales","SA_REP","Sales Representative",8400
+179,80,"Sales","SA_REP","Sales Representative",6200
+100,90,"Executive","AD_PRES","President",24000
+101,90,"Executive","AD_VP","Administration Vice President",17000
+102,90,"Executive","AD_VP","Administration Vice President",17000
+108,100,"Finance","FI_MGR","Finance Manager",12008
+109,100,"Finance","FI_ACCOUNT","Accountant",9000
+110,100,"Finance","FI_ACCOUNT","Accountant",8200
+111,100,"Finance","FI_ACCOUNT","Accountant",7700
+112,100,"Finance","FI_ACCOUNT","Accountant",7800
+113,100,"Finance","FI_ACCOUNT","Accountant",6900
+205,110,"Accounting","AC_MGR","Accounting Manager",12008
+206,110,"Accounting","AC_ACCOUNT","Public Accountant",8300
