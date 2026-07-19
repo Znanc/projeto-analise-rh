@@ -117,7 +117,7 @@ Os resultados demonstram como a combinação entre SQL e Python possibilita tran
 ## 1. Clonar o repositório
 
 ```bash
-git clone <URL_DO_REPOSITORIO>
+git clone https://github.com/Znanc/projeto-analise-rh.git
 ```
 
 ## 2. Instalar as bibliotecas
